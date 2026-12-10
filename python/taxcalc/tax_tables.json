@@ -1,0 +1,376 @@
+{
+  "2026": {
+    "status": "official",
+    "notes": [
+      "Federal brackets, standard deductions, and LTCG thresholds from IRS Rev. Proc. 2025-32.",
+      "California FTB brackets, standard deductions, and exemption credits indexed for Tax Year 2026.",
+      "California SDI rate is 1.3% with no wage cap (EDD 2026)."
+    ],
+    "limits": {
+      "social_security_wage_base": 184500,
+      "social_security_rate": 0.062,
+      "medicare_rate": 0.0145,
+      "additional_medicare_rate": 0.009,
+      "niit_rate": 0.038,
+      "ca_sdi_rate": 0.013,
+      "ca_mental_health_threshold": 1000000,
+      "ca_mental_health_rate": 0.01,
+      "traditional_401k_limit": 24500,
+      "traditional_401k_catchup_50": 8000,
+      "hsa_self_limit": 4400,
+      "hsa_family_limit": 8750,
+      "capital_loss_deduction_limit": {
+        "single": 3000,
+        "mfj": 3000,
+        "mfs": 1500,
+        "hoh": 3000
+      }
+    },
+    "additional_medicare_threshold": {
+      "single": 200000,
+      "mfj": 250000,
+      "mfs": 125000,
+      "hoh": 200000
+    },
+    "niit_threshold": {
+      "single": 200000,
+      "mfj": 250000,
+      "mfs": 125000,
+      "hoh": 200000
+    },
+    "federal": {
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200,
+        "mfs": 16100,
+        "hoh": 24150
+      },
+      "ordinary_brackets": {
+        "single": [
+          [12400, 0.10],
+          [50400, 0.12],
+          [105700, 0.22],
+          [201775, 0.24],
+          [256225, 0.32],
+          [640600, 0.35],
+          [null, 0.37]
+        ],
+        "mfj": [
+          [24800, 0.10],
+          [100800, 0.12],
+          [211400, 0.22],
+          [403550, 0.24],
+          [512450, 0.32],
+          [768700, 0.35],
+          [null, 0.37]
+        ],
+        "mfs": [
+          [12400, 0.10],
+          [50400, 0.12],
+          [105700, 0.22],
+          [201775, 0.24],
+          [256225, 0.32],
+          [384350, 0.35],
+          [null, 0.37]
+        ],
+        "hoh": [
+          [17700, 0.10],
+          [67450, 0.12],
+          [105700, 0.22],
+          [201750, 0.24],
+          [256200, 0.32],
+          [640600, 0.35],
+          [null, 0.37]
+        ]
+      },
+      "ltcg_brackets": {
+        "single": [
+          [49450, 0.00],
+          [545500, 0.15],
+          [null, 0.20]
+        ],
+        "mfj": [
+          [98900, 0.00],
+          [613700, 0.15],
+          [null, 0.20]
+        ],
+        "mfs": [
+          [49450, 0.00],
+          [306850, 0.15],
+          [null, 0.20]
+        ],
+        "hoh": [
+          [66200, 0.00],
+          [579600, 0.15],
+          [null, 0.20]
+        ]
+      }
+    },
+    "california": {
+      "standard_deduction": {
+        "single": 5900,
+        "mfj": 11800,
+        "mfs": 5900,
+        "hoh": 11800
+      },
+      "personal_exemption_credit": {
+        "single": 158,
+        "mfj": 316,
+        "mfs": 158,
+        "hoh": 158
+      },
+      "personal_exemption_count": {
+        "single": 1,
+        "mfj": 2,
+        "mfs": 1,
+        "hoh": 1
+      },
+      "exemption_phaseout_agi": {
+        "single": 260778,
+        "mfj": 521561,
+        "mfs": 260778,
+        "hoh": 391173
+      },
+      "exemption_phaseout_increment": {
+        "single": 2500,
+        "mfj": 2500,
+        "mfs": 1250,
+        "hoh": 2500
+      },
+      "exemption_phaseout_reduction_per_exemption": 6,
+      "ordinary_brackets": {
+        "single": [
+          [11456, 0.01],
+          [27157, 0.02],
+          [42861, 0.04],
+          [59498, 0.06],
+          [75197, 0.08],
+          [384109, 0.093],
+          [460927, 0.103],
+          [768213, 0.113],
+          [null, 0.123]
+        ],
+        "mfj": [
+          [22912, 0.01],
+          [54314, 0.02],
+          [85722, 0.04],
+          [118996, 0.06],
+          [150394, 0.08],
+          [768218, 0.093],
+          [921854, 0.103],
+          [1536426, 0.113],
+          [null, 0.123]
+        ],
+        "mfs": [
+          [11456, 0.01],
+          [27157, 0.02],
+          [42861, 0.04],
+          [59498, 0.06],
+          [75197, 0.08],
+          [384109, 0.093],
+          [460927, 0.103],
+          [768213, 0.113],
+          [null, 0.123]
+        ],
+        "hoh": [
+          [22927, 0.01],
+          [54316, 0.02],
+          [70018, 0.04],
+          [86654, 0.06],
+          [102356, 0.08],
+          [522385, 0.093],
+          [626864, 0.103],
+          [1044771, 0.113],
+          [null, 0.123]
+        ]
+      }
+    }
+  },
+  "2027": {
+    "status": "preliminary_ca_ftb",
+    "notes": [
+      "Federal brackets, standard deductions, and LTCG thresholds from IRS Rev. Proc. 2026-35.",
+      "Social Security wage base ($192,300), 401(k) limit ($25,500), and CA SDI rate (1.4%, uncapped) are official for 2027.",
+      "CA FTB 2027 income tax brackets, standard deductions, and exemption credits use 2026 FTB values as a conservative baseline until FTB publishes official 2027 indexing in late Dec 2026. Update tax_tables.json when released."
+    ],
+    "limits": {
+      "social_security_wage_base": 192300,
+      "social_security_rate": 0.062,
+      "medicare_rate": 0.0145,
+      "additional_medicare_rate": 0.009,
+      "niit_rate": 0.038,
+      "ca_sdi_rate": 0.014,
+      "ca_mental_health_threshold": 1000000,
+      "ca_mental_health_rate": 0.01,
+      "traditional_401k_limit": 25500,
+      "traditional_401k_catchup_50": 8500,
+      "hsa_self_limit": 4500,
+      "hsa_family_limit": 9000,
+      "capital_loss_deduction_limit": {
+        "single": 3000,
+        "mfj": 3000,
+        "mfs": 1500,
+        "hoh": 3000
+      }
+    },
+    "additional_medicare_threshold": {
+      "single": 200000,
+      "mfj": 250000,
+      "mfs": 125000,
+      "hoh": 200000
+    },
+    "niit_threshold": {
+      "single": 200000,
+      "mfj": 250000,
+      "mfs": 125000,
+      "hoh": 200000
+    },
+    "federal": {
+      "standard_deduction": {
+        "single": 16600,
+        "mfj": 33200,
+        "mfs": 16600,
+        "hoh": 24925
+      },
+      "ordinary_brackets": {
+        "single": [
+          [12800, 0.10],
+          [52025, 0.12],
+          [109125, 0.22],
+          [208325, 0.24],
+          [264550, 0.32],
+          [661375, 0.35],
+          [null, 0.37]
+        ],
+        "mfj": [
+          [25600, 0.10],
+          [104050, 0.12],
+          [218250, 0.22],
+          [416650, 0.24],
+          [529100, 0.32],
+          [793650, 0.35],
+          [null, 0.37]
+        ],
+        "mfs": [
+          [12800, 0.10],
+          [52025, 0.12],
+          [109125, 0.22],
+          [208325, 0.24],
+          [264550, 0.32],
+          [396825, 0.35],
+          [null, 0.37]
+        ],
+        "hoh": [
+          [18250, 0.10],
+          [70050, 0.12],
+          [109125, 0.22],
+          [208350, 0.24],
+          [264550, 0.32],
+          [661350, 0.35],
+          [null, 0.37]
+        ]
+      },
+      "ltcg_brackets": {
+        "single": [
+          [51050, 0.00],
+          [563200, 0.15],
+          [null, 0.20]
+        ],
+        "mfj": [
+          [102100, 0.00],
+          [633600, 0.15],
+          [null, 0.20]
+        ],
+        "mfs": [
+          [51050, 0.00],
+          [316800, 0.15],
+          [null, 0.20]
+        ],
+        "hoh": [
+          [68350, 0.00],
+          [598400, 0.15],
+          [null, 0.20]
+        ]
+      }
+    },
+    "california": {
+      "standard_deduction": {
+        "single": 5900,
+        "mfj": 11800,
+        "mfs": 5900,
+        "hoh": 11800
+      },
+      "personal_exemption_credit": {
+        "single": 158,
+        "mfj": 316,
+        "mfs": 158,
+        "hoh": 158
+      },
+      "personal_exemption_count": {
+        "single": 1,
+        "mfj": 2,
+        "mfs": 1,
+        "hoh": 1
+      },
+      "exemption_phaseout_agi": {
+        "single": 260778,
+        "mfj": 521561,
+        "mfs": 260778,
+        "hoh": 391173
+      },
+      "exemption_phaseout_increment": {
+        "single": 2500,
+        "mfj": 2500,
+        "mfs": 1250,
+        "hoh": 2500
+      },
+      "exemption_phaseout_reduction_per_exemption": 6,
+      "ordinary_brackets": {
+        "single": [
+          [11456, 0.01],
+          [27157, 0.02],
+          [42861, 0.04],
+          [59498, 0.06],
+          [75197, 0.08],
+          [384109, 0.093],
+          [460927, 0.103],
+          [768213, 0.113],
+          [null, 0.123]
+        ],
+        "mfj": [
+          [22912, 0.01],
+          [54314, 0.02],
+          [85722, 0.04],
+          [118996, 0.06],
+          [150394, 0.08],
+          [768218, 0.093],
+          [921854, 0.103],
+          [1536426, 0.113],
+          [null, 0.123]
+        ],
+        "mfs": [
+          [11456, 0.01],
+          [27157, 0.02],
+          [42861, 0.04],
+          [59498, 0.06],
+          [75197, 0.08],
+          [384109, 0.093],
+          [460927, 0.103],
+          [768213, 0.113],
+          [null, 0.123]
+        ],
+        "hoh": [
+          [22927, 0.01],
+          [54316, 0.02],
+          [70018, 0.04],
+          [86654, 0.06],
+          [102356, 0.08],
+          [522385, 0.093],
+          [626864, 0.103],
+          [1044771, 0.113],
+          [null, 0.123]
+        ]
+      }
+    }
+  }
+}

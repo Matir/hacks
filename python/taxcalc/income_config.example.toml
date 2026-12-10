@@ -1,0 +1,32 @@
+# Example configuration for after_tax_income.py
+# Copy to e.g. my_income.toml and run:
+#   ./after_tax_income.py --config my_income.toml
+# Any value here can be overridden on the command line, e.g.:
+#   ./after_tax_income.py --config my_income.toml --year 2027 --ltcg 50000
+
+tax_year = 2026
+# Options: "single", "mfj", "mfs", "hoh"
+filing_status = "single"
+
+[income]
+salary = 200000
+bonus = 25000
+rsu = 50000
+short_term_cap_gains = 5000
+long_term_cap_gains = 20000
+# Prior-year capital loss carryovers (enter as positive dollar amounts)
+cap_loss_carryover_st = 0
+cap_loss_carryover_lt = 0
+qualified_dividends = 3000
+ordinary_dividends = 500
+taxable_interest = 2000
+
+[deductions]
+# Traditional 401(k)/403(b): reduces Fed & CA income tax; still subject to FICA & CA SDI
+traditional_401k = 24500
+# Section 125 (health/dental/vision/FSA): reduces Fed, CA, FICA, & CA SDI
+section_125 = 3600
+# Payroll HSA: reduces Fed & FICA; remains TAXABLE in California (PIT & CA SDI)
+hsa = 4400
+# Other above-the-line pre-tax deductions (reduces Fed & CA income tax only)
+other_pretax = 0
